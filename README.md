@@ -19,6 +19,6 @@ I spend most of my time working with AWS, Linux, Docker, and Python, and I write
 
 ## Credentials
 
-- AWS SimuLearn Training Badge
+- AWS SimuLearn Training Badges (2x: Foundations, Security Foundations)
 - Microsoft Applied Skills: Azure Management Tasks
 - Forage AWS Solutions Architecture Job Simulation
