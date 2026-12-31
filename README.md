@@ -9,7 +9,7 @@ I focus on secure AWS infrastructure, keyless OIDC CI/CD pipelines, Linux admini
 ## Featured Projects
 
 - **[AWS Keyless OIDC CI/CD Pipeline](https://github.com/mukunda6751/aws-keyless-oidc-cicd):** Keyless GitHub Actions deployment pipeline to Amazon S3 using AWS IAM OIDC federation (`sts:AssumeRoleWithWebIdentity`), immutable `owner_id`/`repo_id` trust policies locked to `main`, and least-privilege IAM—eliminating static AWS access keys.
-- **[UrbanLLM](https://github.com/HarshRajSahu007/UrbanLLM):** Lightweight Large Language Model framework for citizen complaint classification and priority-aware smart city response. Curated 8,500+ civic records, built confidence-based ML fallback logic, and co-authored the research paper accepted at **INCON 2027**.
+- **[UrbanLLM](https://github.com/HarshRajSahu007/UrbanLLM):** Lightweight Large Language Model framework for citizen complaint classification and priority-aware smart city response. Curated 8,500+ civic records, built confidence-based ML fallback logic.
 - **Docker MCP Server Automation:** Local Docker Model Context Protocol (MCP) server built with Python and `uv` to inspect and manage containers directly from IDE workflows.
 - **SmartGap / MathBridge:** Full-stack adaptive mathematics learning platform built with PHP 8, MySQL, Bootstrap 5, Chart.js, and Gemini API hint/explanation endpoints.
 
