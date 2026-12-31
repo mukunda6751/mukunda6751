@@ -1,6 +1,6 @@
 # Mukunda Patil
 
-Cloud and DevOps Engineer based in Pune, India (MCA candidate). Currently a Jr. Engineer Intern (Cloud & DevOps) at **Cravita Technologies India Pvt. Ltd.**, previously an AI Research Intern on the **[UrbanLLM](https://github.com/HarshRajSahu007/UrbanLLM)** project (paper accepted at **INCON 2027**).
+Cloud and DevOps Engineer based in Pune, India (MCA candidate). Currently a Jr. Engineer Intern (Cloud & DevOps) at **Cravita Technologies India Pvt. Ltd.**, previously an AI Research Intern on the **[UrbanLLM](https://github.com/HarshRajSahu007/UrbanLLM)** project.
 
 I focus on secure AWS infrastructure, keyless OIDC CI/CD pipelines, Linux administration, Docker, and Python—and I write technical articles on AWS Builder Center.
 
